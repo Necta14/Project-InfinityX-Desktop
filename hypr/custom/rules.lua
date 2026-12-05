@@ -1,0 +1,2 @@
+-- Your own window rules. This file is yours: the installer never overwrites it once it exists.
+-- Example: hl.window_rule({ match = { class = "^my-app$" }, float = true, center = true })

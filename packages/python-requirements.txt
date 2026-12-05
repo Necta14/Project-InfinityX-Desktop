@@ -1,0 +1,22 @@
+# Python packages for the shell's virtual environment (~/.local/state/quickshell/.venv).
+# Each entry was checked against the imports in <shell>/scripts.
+# Created by install.sh with:  uv venv --python 3.12 <venv>  &&  uv pip install -r this file
+
+# Material colour scheme generation (scripts/colors/*.py)
+materialyoucolor
+# Image analysis: text colour, least busy region, scheme from image (scripts/images, scripts/colors)
+pillow
+numpy
+opencv-python-headless
+# Thumbnail generator (scripts/thumbnails/thumbgen.py)
+click
+tqdm
+loguru
+# GnomeDesktop bindings for thumbgen; builds against the system libraries
+# (gobject-introspection, cairo, gnome-desktop-4 from recommended.txt)
+pygobject
+# Qt/KDE colour sync: run by matugen/templates/kde/kde-material-you-colors-wrapper.sh
+kde-material-you-colors
+# Optional, left out on purpose (install by hand if you use the feature):
+#   rembg[cpu]   depth-mask effect on the lock screen (scripts/images/depth-mask.py)
+#   evdev        Phone Hub display bridge (scripts/phonehub/display.py)

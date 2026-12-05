@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "updated": "2026-12-05",
+  "themes": [
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "author": "Project InfinityX",
+      "version": "1.0",
+      "description": "A pale, warm light theme: the same shapes washed out to a morning peach, squircle icons and a tall-stack clock.",
+      "tags": [
+        "light",
+        "warm",
+        "clock"
+      ],
+      "category": "light",
+      "previews": [
+        "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/themes/daybreak/previews/wallpaper.png"
+      ],
+      "download": "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/packs/daybreak.zip",
+      "sha256": "f3446655a6ed60397657d2fb2b191883bd35eb3cad114354c0eb664b7ad22d80",
+      "size": 135642
+    },
+    {
+      "id": "dusk-contours",
+      "name": "Dusk Contours",
+      "author": "Project InfinityX",
+      "version": "1.0",
+      "description": "The stock InfinityX shapes in their original dark purple, drifting slowly. Cookie clock, floating bar.",
+      "tags": [
+        "dark",
+        "animated",
+        "default"
+      ],
+      "category": "animated",
+      "previews": [
+        "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/themes/dusk-contours/previews/wallpaper.png"
+      ],
+      "download": "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/packs/dusk-contours.zip",
+      "sha256": "f9e6d26fc9617ca55e2b6ba84f96249c12d296d93aa4cd52e9eacff3b51bc30a",
+      "size": 327208
+    },
+    {
+      "id": "quiet-mono",
+      "name": "Quiet Mono",
+      "author": "Project InfinityX",
+      "version": "1.0",
+      "description": "Greyscale and calm: a monochrome palette, plain outlined clock and a square-tiled quick panel.",
+      "tags": [
+        "dark",
+        "minimal",
+        "monochrome"
+      ],
+      "category": "dark",
+      "previews": [
+        "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/themes/quiet-mono/previews/wallpaper.png"
+      ],
+      "download": "https://raw.githubusercontent.com/Necta14/Project-InfinityX-Desktop-Themes/main/packs/quiet-mono.zip",
+      "sha256": "8e72891d6ab660efb2cad56c4d61a79b73631bcd319fbc60022543de3e6a0063",
+      "size": 123158
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "id": "quiet-mono",
+  "name": "Quiet Mono",
+  "author": "Project InfinityX",
+  "version": "1.0",
+  "description": "Greyscale and calm: a monochrome palette, plain outlined clock and a square-tiled quick panel.",
+  "license": "GPL-3.0-or-later",
+  "tags": [
+    "dark",
+    "minimal",
+    "monochrome"
+  ],
+  "previews": [
+    "previews/wallpaper.png"
+  ],
+  "apply": {
+    "colors": {
+      "mode": "dark",
+      "scheme": "scheme-monochrome"
+    },
+    "settings": {
+      "bar.cornerStyle": 2,
+      "bar.borderless": true,
+      "bar.showBackground": false,
+      "background.widgets.clock.style": "outline",
+      "background.widgets.clock.styleLocked": "outline",
+      "appearance.themedIcons.shape": "squircle",
+      "appearance.settingsStyle.iconStyle": 5,
+      "sidebar.quickToggles.android.tileShape": "square",
+      "sidebar.quickToggles.android.tileColumns": 3,
+      "lock.blur.enable": false
+    },
+    "wallpaper": "wallpaper.png"
+  }
+}

@@ -1,0 +1,62 @@
+# Package list: RECOMMENDED. Everything starts without these, but a feature or the look is missing.
+
+# Look: GTK theme, cursor, remaining fonts
+adw-gtk-theme
+bibata-cursor-theme-bin
+ttf-readex-pro
+otf-space-grotesk
+ttf-rubik-vf
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+ttf-twemoji
+
+# Settings pages and default-app buttons (KDE modules, system monitor, volume mixer)
+kcmutils
+kdialog
+kde-cli-tools
+kconfig
+plasma-systemmonitor
+pavucontrol-qt
+xdg-desktop-portal-gtk
+
+# Screenshot annotation (Edit action of the screen snip)
+swappy
+
+# Media, images, video thumbnails
+imagemagick
+ffmpeg
+playerctl
+bc
+
+# Power and hardware
+power-profiles-daemon
+ddcutil
+fprintd
+
+# On-screen keyboard (also enable the user service in the installer's ydotool stage)
+ydotool
+
+# Fallback launcher and session menu used when the shell is not running
+fuzzel
+wlogout
+
+# Screenshots, colour picker, OCR
+hyprshot
+hyprpicker
+tesseract
+tesseract-data-eng
+
+# System pages (Settings -> Apps, Storage, Network, System)
+pacman-contrib
+udisks2
+util-linux
+pciutils
+iw
+iproute2
+
+# Build requirements for pygobject in the Python venv (thumbnails use GnomeDesktop)
+gobject-introspection
+cairo
+pkgconf
+gnome-desktop-4

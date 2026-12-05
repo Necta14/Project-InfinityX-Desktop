@@ -1,0 +1,14 @@
+# Packages that come from the AUR (everything else is in the official repositories).
+# The installer builds these through an existing AUR helper (yay or paru); it never installs a helper.
+quickshell-git
+ttf-material-symbols-variable-git
+ttf-readex-pro
+otf-space-grotesk
+ttf-rubik-vf
+ttf-twemoji
+bibata-cursor-theme-bin
+libcava
+phonehub
+cloudflare-warp-bin
+mpvpaper
+songrec

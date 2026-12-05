@@ -1,0 +1,162 @@
+#!/usr/bin/env bash
+# infinityx-session - start Project InfinityX Desktop next to your own Hyprland configuration.
+#
+# Hyprland and the shell read ~/.config/hypr. To keep your own configuration untouched, this
+# launcher points ~/.config/hypr at the profile folder ~/.config/hypr-infinityx for the time the
+# session runs, and puts your own configuration back when the session ends.
+#
+#   infinityx-session            start the session (what the "Project InfinityX" login entry runs)
+#   infinityx-session --restore  put the previous ~/.config/hypr back (after a crash or power loss)
+#   infinityx-session --status   say whether a switch is active
+#
+# What it does, in order (every step is reversible and recorded in
+# ~/.local/state/infinityx-desktop/session-switch):
+#   1. refuses to start when another Project InfinityX session is active;
+#   2. a symlink at ~/.config/hypr is remembered (its target) and replaced by the profile link;
+#      a real folder is RENAMED to ~/.config/hypr.saved-by-infinityx-<time> (never deleted, never copied);
+#   3. starts uwsm (systemd systems) or Hyprland directly;
+#   4. when Hyprland exits (or the launcher is terminated) it restores what was there before.
+# Limits are listed in docs/installation.md ("Profile mode and its limits").
+set -euo pipefail
+
+CFG="$HOME/.config"
+HYPR="$CFG/hypr"
+PROFILE="$CFG/hypr-infinityx"
+STATE_DIR="$HOME/.local/state/infinityx-desktop"
+STATE="$STATE_DIR/session-switch"
+SESSION_LOG="$STATE_DIR/session.log"
+
+log() {
+    mkdir -p -- "$STATE_DIR" 2>/dev/null || true
+    printf 'infinityx-session: %s\n' "$*" >&2
+    printf '%s infinityx-session: %s\n' "$(date -Is)" "$*" >> "$SESSION_LOG" 2>/dev/null || true
+}
+die() { log "error: $*"; exit 1; }
+
+state_get() { sed -n "s/^$1=//p" "$STATE" 2>/dev/null | head -n1; }
+
+boot_id() { cat /proc/sys/kernel/random/boot_id 2>/dev/null || echo unknown; }
+
+# true when the state file belongs to a session that is still running on this boot
+session_active() {
+    local pid boot
+    [ -f "$STATE" ] || return 1
+    pid=$(state_get pid); boot=$(state_get boot)
+    [ -n "$pid" ] && [ "$boot" = "$(boot_id)" ] && [ -d "/proc/$pid" ]
+}
+
+restore() {
+    local kind saved target
+    if [ ! -f "$STATE" ]; then log "nothing to restore."; return 0; fi
+    kind=$(state_get saved_kind); saved=$(state_get saved_path); target=$(state_get link_target)
+    if [ -L "$HYPR" ]; then
+        case "$(readlink -- "$HYPR")" in
+            hypr-infinityx|"$PROFILE") rm -f -- "$HYPR" ;;
+            *) log "$HYPR no longer points to the profile; left alone." ;;
+        esac
+    elif [ -e "$HYPR" ]; then
+        log "$HYPR is a real folder now; not touching it."
+    fi
+    case "$kind" in
+        moved)
+            if [ -n "$saved" ] && [ -e "$saved" ]; then
+                if [ -e "$HYPR" ] || [ -L "$HYPR" ]; then
+                    log "cannot put your folder back: $HYPR exists. Your configuration is safe at: $saved"
+                    return 1
+                fi
+                mv -- "$saved" "$HYPR"
+                log "restored $HYPR"
+            fi ;;
+        link)
+            if [ ! -e "$HYPR" ] && [ ! -L "$HYPR" ] && [ -n "$target" ]; then
+                ln -s -- "$target" "$HYPR"
+                log "restored the symlink $HYPR -> $target"
+            fi ;;
+    esac
+    rm -f -- "$STATE"
+    return 0
+}
+
+switch_in() {
+    local kind=none saved="" target="" tmp
+    mkdir -p -- "$STATE_DIR"
+    if [ -L "$HYPR" ]; then
+        kind=link; target=$(readlink -- "$HYPR")
+    elif [ -e "$HYPR" ]; then
+        kind=moved; saved="$CFG/hypr.saved-by-infinityx-$(date +%Y%m%d-%H%M%S)"
+        [ ! -e "$saved" ] || die "$saved already exists"
+    fi
+    tmp=$(mktemp "$STATE_DIR/session-switch.XXXXXX")
+    {
+        printf 'pid=%s\n' "$$"
+        printf 'boot=%s\n' "$(boot_id)"
+        printf 'started=%s\n' "$(date -Is)"
+        printf 'saved_kind=%s\n' "$kind"
+        printf 'saved_path=%s\n' "$saved"
+        printf 'link_target=%s\n' "$target"
+    } > "$tmp"
+    # the state is written BEFORE anything is changed, so an interrupted run can always be restored
+    mv -- "$tmp" "$STATE"
+    case "$kind" in
+        link) rm -f -- "$HYPR" ;;
+        moved) mv -- "$HYPR" "$saved" ;;
+    esac
+    ln -s -- hypr-infinityx "$HYPR"
+    log "switched $HYPR to the Project InfinityX profile (previous: $kind${saved:+ saved at $saved}${target:+ -> $target})"
+}
+
+case "${1:-}" in
+    --restore) restore; exit $? ;;
+    --status)
+        if [ -f "$STATE" ]; then
+            if session_active; then echo "active: a Project InfinityX session is running (pid $(state_get pid))"
+            else echo "stale: a previous switch was not restored; run: infinityx-session --restore"; fi
+            sed 's/^/  /' "$STATE"
+        else
+            echo "inactive: ~/.config/hypr is not switched"
+        fi
+        exit 0 ;;
+    --help|-h) sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    '') : ;;
+    *) die "unknown option: $1 (try --help)" ;;
+esac
+
+if session_active; then die "another Project InfinityX session is already active (pid $(state_get pid))."; fi
+if [ -f "$STATE" ]; then
+    log "a previous switch was not restored; restoring it first."
+    restore || die "could not restore the previous state; see $STATE"
+fi
+[ -f "$PROFILE/hyprland.lua" ] || die "$PROFILE/hyprland.lua not found: run install.sh first."
+[ -f "$PROFILE/.infinityx-desktop" ] || die "$PROFILE was not installed by Project InfinityX Desktop (marker file missing)."
+
+switch_in
+trap 'restore || true' EXIT
+trap 'exit 143' TERM
+trap 'exit 130' INT
+trap 'exit 129' HUP
+
+# environment of the profile (cursor theme, Qt platform theme); the installer writes it
+if [ -f "$PROFILE/session-env" ]; then
+    set -a
+    # shellcheck disable=SC1091
+    . "$PROFILE/session-env"
+    set +a
+fi
+
+if [ -n "${INFINITYX_SESSION_CMD:-}" ]; then
+    # shellcheck disable=SC2206  # a command line given by the user for testing; splitting is intended
+    cmd=($INFINITYX_SESSION_CMD)
+elif [ -d /run/systemd/system ] && command -v uwsm >/dev/null 2>&1; then
+    cmd=(uwsm start -e -D Hyprland hyprland.desktop)
+elif command -v start-hyprland >/dev/null 2>&1; then
+    cmd=(start-hyprland)
+else
+    cmd=(Hyprland)
+fi
+log "starting: ${cmd[*]}"
+set +e
+"${cmd[@]}"
+rc=$?
+set -e
+log "the session ended (exit status $rc)."
+exit "$rc"

@@ -1,0 +1,5 @@
+-- Your own keybinds. This file is yours: the installer never overwrites it once it exists.
+-- Example (move/resize windows with the mouse while holding keys):
+--   hl.bind("SUPER + Z", hl.dsp.window.drag(), { mouse = true, description = "Window: Move (hold)" })
+-- The installer may add a managed "laptop extras" block at the end of this file when you
+-- opt in; keep its BEGIN/END marker lines intact.

@@ -1,0 +1,8 @@
+morph	Shape Shift	StyleShapeShift	An M3 shape that morphs per case, filled with liquid up to the level.	An M3 shape that morphs per case, filled with liquid up to the level.
+rail	Edge Rail	StyleEdgeRail	A vertical rail glued to the right edge; the fan climbs 4 steps.	A vertical rail glued to the right edge; the fan climbs 4 steps.
+island	Island	StyleIsland	A black capsule at the top that stretches like a dynamic island.	A black capsule at the top that stretches like a dynamic island.
+dial	Dial	StyleDial	A round dial: 270° arc with ticks and counting digits.	A round dial: 270° arc with ticks and counting digits.
+type	Variable Type	StyleVariableType	Huge numerals bottom-left; the font gets bolder as the value rises.	Huge numerals bottom-left; the font gets bolder as the value rises.
+wave	Wave	StyleWave	A bottom pill with a wavy line; the wave grows with level and speed.	A bottom pill with a wavy line; the wave grows with level and speed.
+dots	Dot Matrix	StyleDotMatrix	A dot-matrix panel top-right, with LED digits and letters.	A dot-matrix panel top-right, with LED digits and letters.
+bloom	Corner Bloom	StyleCornerBloom	A quarter circle blooming from the bottom-right corner; rings for the fan.	A quarter circle blooming from the bottom-right corner; rings for the fan.

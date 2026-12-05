@@ -1,0 +1,2 @@
+-- This file will not be overwritten across updates. The file name is for organization only.
+-- See the corresponding files in ~/.config/hypr/hyprland for examples.

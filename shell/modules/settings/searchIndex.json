@@ -1,0 +1,3662 @@
+[
+ {
+  "page": 0,
+  "label": "Colors",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 0,
+  "label": "Themes",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 0,
+  "label": "Statusbar",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 0,
+  "label": "QS Panel",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 0,
+  "label": "Desktop clock & widgets",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "Internet",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "Airplane mode",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "Hotspot",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "VPN",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "Ethernet",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 1,
+  "label": "Private DNS",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 2,
+  "label": "Connected devices",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 2,
+  "label": "No Bluetooth adapter found",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 2,
+  "label": "Pair new device",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 2,
+  "label": "Available devices",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 2,
+  "label": "No devices found yet",
+  "section": "Available devices",
+  "kind": "item"
+ },
+ {
+  "page": 2,
+  "label": "Saved devices",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 2,
+  "label": "Connection preferences",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 3,
+  "label": "Brightness",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 3,
+  "label": "Lock display",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 3,
+  "label": "Lock screen",
+  "section": "Lock display",
+  "kind": "item"
+ },
+ {
+  "page": 3,
+  "label": "Appearance",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 3,
+  "label": "Dark theme",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 3,
+  "label": "Night Light",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 3,
+  "label": "Anti-flashbang",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 3,
+  "label": "Displays",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 3,
+  "label": "Arrange displays",
+  "section": "Displays",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Wallpaper",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Colors",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Clock",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Animated wallpaper",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Desktop widgets",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Widgets",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Weather effects",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Depth effect",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "More lock screen settings",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Themes",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 4,
+  "label": "Shell quick options",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 5,
+  "label": "All apps",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 5,
+  "label": "General",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 5,
+  "label": "Default apps",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 5,
+  "label": "Autostart apps",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 5,
+  "label": "App sources",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "General",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 6,
+  "label": "Do Not Disturb",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "Edge light",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "Unread count in the bar",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "Pop-ups",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 6,
+  "label": "Show for (ms) unless the app sets its own",
+  "section": "Pop-ups",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "Show on one monitor only",
+  "section": "Pop-ups",
+  "kind": "item"
+ },
+ {
+  "page": 6,
+  "label": "Monitor name",
+  "section": "Pop-ups",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Media volume",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Microphone volume",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Do Not Disturb",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Media",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 7,
+  "label": "Output",
+  "section": "Media",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Input",
+  "section": "Media",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "App volume",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 7,
+  "label": "Sounds",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 7,
+  "label": "Battery alert sounds",
+  "section": "Sounds",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Timer (Pomodoro) sounds",
+  "section": "Sounds",
+  "kind": "item"
+ },
+ {
+  "page": 7,
+  "label": "Audio",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 7,
+  "label": "Equalizer and effects",
+  "section": "Audio",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "No battery",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "This computer runs on AC power.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Battery Saver",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Charging",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Sleep and idle",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 8,
+  "label": "Keep awake",
+  "section": "Sleep and idle",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Lock screen",
+  "section": "Sleep and idle",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Sleep",
+  "section": "Sleep and idle",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Battery information",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 8,
+  "label": "Health",
+  "section": "Battery information",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Cycle count",
+  "section": "Battery information",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Technology",
+  "section": "Battery information",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Temperature",
+  "section": "Battery information",
+  "kind": "item"
+ },
+ {
+  "page": 8,
+  "label": "Remaining battery life is approximate and can change based on usage.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 9,
+  "label": "Free up space",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 9,
+  "label": "Open the file manager to review and delete files",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 9,
+  "label": "Other storage",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 10,
+  "label": "Device unlock",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 10,
+  "label": "Screen lock",
+  "section": "Device unlock",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "Fingerprint",
+  "section": "Device unlock",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "System security",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 10,
+  "label": "Disk encryption",
+  "section": "System security",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "Secure Boot",
+  "section": "System security",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "Firewall",
+  "section": "System security",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "Security updates",
+  "section": "System security",
+  "kind": "item"
+ },
+ {
+  "page": 10,
+  "label": "This is a read-only overview. Disk encryption, Secure Boot and the firewall are set up outside the shell.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Languages",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Keyboard",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Date & time",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Software updates",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Reset options",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Shell",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 11,
+  "label": "Open the shell config file",
+  "section": "Shell",
+  "kind": "item"
+ },
+ {
+  "page": 11,
+  "label": "Restart the shell",
+  "section": "Shell",
+  "kind": "item"
+ },
+ {
+  "page": 12,
+  "label": "Credits & links",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 12,
+  "label": "Documentation",
+  "section": "Credits & links",
+  "kind": "item"
+ },
+ {
+  "page": 12,
+  "label": "Report a Bug",
+  "section": "Credits & links",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Notifications",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Unread indicator: show count",
+  "section": "Notifications",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Positioning",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Bar position",
+  "section": "Positioning",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Automatically hide",
+  "section": "Positioning",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Corner style",
+  "section": "Positioning",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Group style",
+  "section": "Positioning",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Tray",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Utility buttons",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Screen snip",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Color picker",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Keyboard toggle",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Mic toggle",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Dark/Light toggle",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Performance Profile toggle",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Record",
+  "section": "Utility buttons",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Weather",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Enable",
+  "section": "Weather",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Workspaces",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Workspaces shown",
+  "section": "Workspaces",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Number show delay when pressing Super (ms)",
+  "section": "Workspaces",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Number style",
+  "section": "Workspaces",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Tooltips",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Click to show",
+  "section": "Tooltips",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Network traffic monitor",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Show in the bar",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Display mode",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Traffic measurement units",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Layout",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Auto hide",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Auto hide threshold (kB/s)",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Hide arrows",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Refresh interval (s)",
+  "section": "Network traffic monitor",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Battery bar",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 13,
+  "label": "Enable",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Thickness (px)",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Alignment",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Blend colors",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Reverse color direction",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Color",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Low battery color",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Charging animation",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Custom charging color",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 13,
+  "label": "Charging color",
+  "section": "Battery bar",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Animated wallpaper",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 14,
+  "label": "Animate wallpaper packs",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Add a pack from a .zip file",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Make a pack from a picture",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "How packs are made",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Speed (%)",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Movement (%)",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Frames per second",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Pause on battery",
+  "section": "Animated wallpaper",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Parallax",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 14,
+  "label": "Vertical",
+  "section": "Parallax",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Depends on workspace",
+  "section": "Parallax",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Depends on sidebars",
+  "section": "Parallax",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Preferred wallpaper zoom (%)",
+  "section": "Parallax",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Widget: Clock",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 14,
+  "label": "Enable",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Placement",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Show only when locked",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Clock style",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Clock style (locked)",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Clock color",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Two-tone clock (minutes in the tertiary accent)",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Clock size",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Digital clock settings",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Vertical",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Animate time change",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Show date",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Use adaptive alignment",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Font weight",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Font size",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Font width",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Font roundness",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Cookie clock settings",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Auto styling with Gemini",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Use old sine wave cookie implementation",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Sides",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Constantly rotate",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Hour marks",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Digits in the middle",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Dial style",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Hour hand",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Minute hand",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Second hand",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Date style",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Quote",
+  "section": "Widget: Clock",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Widget: Weather",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 14,
+  "label": "Enable",
+  "section": "Widget: Weather",
+  "kind": "item"
+ },
+ {
+  "page": 14,
+  "label": "Placement",
+  "section": "Widget: Weather",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Preview",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Clock",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Clock style",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Android clock: layout",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Clock position",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Clock color",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Two-tone clock (minutes in the tertiary accent)",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Show date above the clock",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Clock size",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Clock weight",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Widgets",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Weather",
+  "section": "Widgets",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Battery",
+  "section": "Widgets",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Now playing",
+  "section": "Widgets",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Next task or date",
+  "section": "Widgets",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Weather effects",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Weather effects over the wallpaper",
+  "section": "Weather effects",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Effect",
+  "section": "Weather effects",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Intensity",
+  "section": "Weather effects",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Depth effect",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Depth effect (subject in front of the clock)",
+  "section": "Depth effect",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Depth mask model",
+  "section": "Depth effect",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Appearance",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Style: general",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Style: Blurred",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Extra wallpaper zoom (%)",
+  "section": "Appearance",
+  "kind": "item"
+ },
+ {
+  "page": 15,
+  "label": "Behavior and security",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 15,
+  "label": "Security",
+  "section": "Behavior and security",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "QS Panel",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "Navigation",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "Buttons",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "Notifications",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "Overlays and tools",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 16,
+  "label": "Font style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Audio",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Earbang protection",
+  "section": "Audio",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Max allowed increase",
+  "section": "Audio",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Volume limit",
+  "section": "Audio",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Battery",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Low warning",
+  "section": "Battery",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Critical warning",
+  "section": "Battery",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Automatic suspend",
+  "section": "Battery",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "at",
+  "section": "Battery",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Full warning",
+  "section": "Battery",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Language",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Interface Language",
+  "section": "Language",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Generate translation with Gemini",
+  "section": "Language",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Policies",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "AI",
+  "section": "Policies",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Weeb",
+  "section": "Policies",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Sounds",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Battery",
+  "section": "Sounds",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Pomodoro",
+  "section": "Sounds",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Time",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Second precision",
+  "section": "Time",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Format",
+  "section": "Time",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Work safety",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 17,
+  "label": "Hide clipboard images copied from sussy sources",
+  "section": "Work safety",
+  "kind": "item"
+ },
+ {
+  "page": 17,
+  "label": "Hide sussy/anime wallpapers",
+  "section": "Work safety",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "AI",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Music Recognition",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Total duration timeout (s)",
+  "section": "Music Recognition",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Polling interval (s)",
+  "section": "Music Recognition",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Networking",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Resources",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Polling interval (ms)",
+  "section": "Resources",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Save paths",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Search",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Use Levenshtein distance-based algorithm instead of fuzzy",
+  "section": "Search",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Prefixes",
+  "section": "Search",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Web search",
+  "section": "Search",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Weather",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 18,
+  "label": "Enable GPS based location",
+  "section": "Weather",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Fahrenheit unit",
+  "section": "Weather",
+  "kind": "item"
+ },
+ {
+  "page": 18,
+  "label": "Polling interval (m)",
+  "section": "Weather",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Color generation",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 19,
+  "label": "Shell & utilities",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Qt apps",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Terminal",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Force dark mode in terminal",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Terminal: Harmony (%)",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Terminal: Harmonize threshold",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 19,
+  "label": "Terminal: Foreground boost (%)",
+  "section": "Color generation",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Theme store",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Colors and dark theme",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Settings style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Wallpaper Styles",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Font style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Lock screen clock style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Desktop clock style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 22,
+  "label": "Quick settings panel",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "General",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 23,
+  "label": "Show random contextual messages",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Show animated settings header",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Blur the header image",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Animations",
+  "section": "General",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Icons style",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 23,
+  "label": "Random colors for settings icons",
+  "section": "Icons style",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Settings icons style",
+  "section": "Icons style",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Settings icons corner style",
+  "section": "Icons style",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Profile",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 23,
+  "label": "Name in the greetings",
+  "section": "Profile",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Profile picture",
+  "section": "Profile",
+  "kind": "item"
+ },
+ {
+  "page": 23,
+  "label": "Use the default picture",
+  "section": "Profile",
+  "kind": "item"
+ },
+ {
+  "page": 24,
+  "label": "Services",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 24,
+  "label": "General",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 24,
+  "label": "Advanced",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 24,
+  "label": "Edge light",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 24,
+  "label": "Overlays and tools",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "No results found",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Try another word, or an author's name.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "You're offline",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Failed to load themes",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "No themes available",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Check back later for new themes",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Community",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Installed",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "On this device",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Your themes",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 26,
+  "label": "Import a theme pack",
+  "section": "Your themes",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Export current look",
+  "section": "Your themes",
+  "kind": "item"
+ },
+ {
+  "page": 26,
+  "label": "Export current look",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 27,
+  "label": "What it changes",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 27,
+  "label": "Download the theme to see exactly what it changes",
+  "section": "What it changes",
+  "kind": "item"
+ },
+ {
+  "page": 27,
+  "label": "This theme cannot be applied",
+  "section": "What it changes",
+  "kind": "item"
+ },
+ {
+  "page": 27,
+  "label": "Delete this theme?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Edge light",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 28,
+  "label": "Enable",
+  "section": "Edge light",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Look",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 28,
+  "label": "Pulse count",
+  "section": "Look",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Stroke width (px)",
+  "section": "Look",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Corner radius (px)",
+  "section": "Look",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Render style",
+  "section": "Look",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Animation effect",
+  "section": "Look",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Color",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 28,
+  "label": "Color mode",
+  "section": "Color",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Custom color",
+  "section": "Color",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "When to play",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 28,
+  "label": "Stay dark in Do Not Disturb",
+  "section": "When to play",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Only while the screen is locked",
+  "section": "When to play",
+  "kind": "item"
+ },
+ {
+  "page": 28,
+  "label": "Also over fullscreen windows",
+  "section": "When to play",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Sidebars",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 29,
+  "label": "Show Claude usage limits",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Quick toggles",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Sliders",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Enable",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Brightness",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Volume",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Microphone",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Corner open",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Hover to trigger",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Force hover open at absolute corner",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "with vertical offset",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Place at bottom",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Value scroll",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Visualize region",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Region width",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Region height",
+  "section": "Sidebars",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Quick settings panel",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 29,
+  "label": "Header image",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Use current wallpaper",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Image covers",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Header height (px)",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Image darkening (%)",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Tile shape",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Columns",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 29,
+  "label": "Rows per page",
+  "section": "Quick settings panel",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "On-screen display",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 30,
+  "label": "Timeout (ms)",
+  "section": "On-screen display",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Cheat sheet",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 30,
+  "label": "Super key symbol",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Use macOS-like symbols for mods keys",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Use symbols for function keys",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Use symbols for mouse",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Split buttons",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Keybind font size",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 30,
+  "label": "Description font size",
+  "section": "Cheat sheet",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Dock",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 31,
+  "label": "Enable",
+  "section": "Dock",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Hover to reveal",
+  "section": "Dock",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Pinned on startup",
+  "section": "Dock",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Tint app icons",
+  "section": "Dock",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Overview",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 31,
+  "label": "Enable",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Center icons",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Scale (%)",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Rows",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Columns",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Horizontal order",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 31,
+  "label": "Vertical order",
+  "section": "Overview",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Overlay: General",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 32,
+  "label": "Enable opening zoom animation",
+  "section": "Overlay: General",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Darken screen",
+  "section": "Overlay: General",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Overlay: Crosshair",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 32,
+  "label": "Overlay: Floating Image",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 32,
+  "label": "Region selector (screen snipping/Google Lens)",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 32,
+  "label": "Hint target regions",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Google Lens",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Rectangular selection",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Show aim lines",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Circle selection",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Stroke width",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Padding",
+  "section": "Region selector (screen snipping/Google Lens)",
+  "kind": "item"
+ },
+ {
+  "page": 32,
+  "label": "Wallpaper selector",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 33,
+  "label": "Fonts",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 33,
+  "label": "Main font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Numbers font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Title font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Monospace font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Nerd font icons",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Reading font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 33,
+  "label": "Expressive font",
+  "section": "Fonts",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Wi-Fi",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Connection failed",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Networks",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 34,
+  "label": "Scanningâ¦",
+  "section": "Networks",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "No networks found",
+  "section": "Networks",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Add network",
+  "section": "Networks",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Turn on Wi-Fi to see and join networks.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Saved networks",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 34,
+  "label": "Show password",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 34,
+  "label": "Add network",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Signal strength",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Frequency",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Security",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Auto-connect",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Network details",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 35,
+  "label": "IP address",
+  "section": "Network details",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "Gateway",
+  "section": "Network details",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "DNS",
+  "section": "Network details",
+  "kind": "item"
+ },
+ {
+  "page": 35,
+  "label": "MAC address",
+  "section": "Network details",
+  "kind": "item"
+ },
+ {
+  "page": 36,
+  "label": "VPN error",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 36,
+  "label": "No VPN connections",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 36,
+  "label": "Import a WireGuard (.conf) or OpenVPN (.ovpn) file to add one.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 36,
+  "label": "Import from file",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Use Wi-Fi hotspot",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Hotspot problem",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Hotspot not available",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "This Wi-Fi card cannot create a hotspot.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Hotspot name",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Security",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Hotspot password",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Speed & compatibility",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Changes apply the next time the hotspot starts. Many Wi-Fi cards cannot run a hotspot and stay connected to a network at the same time: Wi-Fi may disconnect while the hotspot is on.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 37,
+  "label": "Show password",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 38,
+  "label": "Trusted",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 38,
+  "label": "Device type",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 38,
+  "label": "Bluetooth address",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 39,
+  "label": "Bluetooth",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 39,
+  "label": "No Bluetooth adapter found",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 39,
+  "label": "Device name",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 39,
+  "label": "Phone Hub",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 39,
+  "label": "Printing",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "Night Light tints your screen amber. This makes it easier to look at your screen or read in dim light, and may help you fall asleep more easily.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "Use Night Light",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "Schedule",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "Start time",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "End time",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 40,
+  "label": "Colour",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 40,
+  "label": "Intensity",
+  "section": "Colour",
+  "kind": "item"
+ },
+ {
+  "page": 41,
+  "label": "Dark theme uses a dark background in the shell and in the apps that follow its colours. It can make the screen easier to look at in low light and saves some battery on OLED screens.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 41,
+  "label": "Use Dark theme",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 41,
+  "label": "The colours are regenerated from the wallpaper when the theme changes, so the switch can take a moment.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Keep these display settings?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Display not found",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "This display is no longer connected.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Resolution",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Refresh rate",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Scale",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Orientation",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 42,
+  "label": "Changes apply right away and last until Hyprland restarts. To keep them for good, put the same line in your Hyprland configuration (monitor = ...).",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "My photos",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "On this device",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "Project InfinityX",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "Animated",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "No pictures here",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 43,
+  "label": "Add or make an animated pack",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 44,
+  "label": "File name",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 44,
+  "label": "Resolution",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 44,
+  "label": "Size",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 44,
+  "label": "The picture is used on the desktop and on the lock screen. The shell's colors are made from it.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 45,
+  "label": "Dark theme",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 45,
+  "label": "Options",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 45,
+  "label": "Transparency",
+  "section": "Options",
+  "kind": "item"
+ },
+ {
+  "page": 45,
+  "label": "Color the shell and apps",
+  "section": "Options",
+  "kind": "item"
+ },
+ {
+  "page": 45,
+  "label": "Color Qt apps",
+  "section": "Options",
+  "kind": "item"
+ },
+ {
+  "page": 45,
+  "label": "Color the terminal",
+  "section": "Options",
+  "kind": "item"
+ },
+ {
+  "page": 46,
+  "label": "Wallpaper & Colors",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 46,
+  "label": "Color scheme",
+  "section": "Wallpaper & Colors",
+  "kind": "item"
+ },
+ {
+  "page": 46,
+  "label": "Transparency",
+  "section": "Wallpaper & Colors",
+  "kind": "item"
+ },
+ {
+  "page": 46,
+  "label": "Bar & screen",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 46,
+  "label": "Bar position",
+  "section": "Bar & screen",
+  "kind": "item"
+ },
+ {
+  "page": 46,
+  "label": "Bar style",
+  "section": "Bar & screen",
+  "kind": "item"
+ },
+ {
+  "page": 46,
+  "label": "Screen round corner",
+  "section": "Bar & screen",
+  "kind": "item"
+ },
+ {
+  "page": 47,
+  "label": "No apps",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 47,
+  "label": "Sort",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Could not uninstall",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Permissions",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Storage",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Open by default",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Start at login",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Package",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 48,
+  "label": "Source",
+  "section": "Package",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Package name",
+  "section": "Package",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Website",
+  "section": "Package",
+  "kind": "item"
+ },
+ {
+  "page": 48,
+  "label": "Force stop?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 49,
+  "label": "Files and media",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 50,
+  "label": "Start at login",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 50,
+  "label": "No apps start at login",
+  "section": "Start at login",
+  "kind": "item"
+ },
+ {
+  "page": 50,
+  "label": "Add app",
+  "section": "Start at login",
+  "kind": "item"
+ },
+ {
+  "page": 50,
+  "label": "Started by the desktop",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 50,
+  "label": "Turn an app off to keep it in the list without starting it. Click an app to remove it from the list. Commands started by the desktop configuration are shown for reference and are not changed here.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 50,
+  "label": "Add app",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 51,
+  "label": "System packages",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 51,
+  "label": "AUR",
+  "section": "System packages",
+  "kind": "item"
+ },
+ {
+  "page": 51,
+  "label": "Flatpak",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 51,
+  "label": "AppImage",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 51,
+  "label": "Android",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 51,
+  "label": "Waydroid",
+  "section": "Android",
+  "kind": "item"
+ },
+ {
+  "page": 51,
+  "label": "Software updates",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "The power profile trades speed for battery life. It applies to the whole system.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Power Profile",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 52,
+  "label": "Performance",
+  "section": "Power Profile",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Balanced",
+  "section": "Power Profile",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Power saver",
+  "section": "Power Profile",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "When the battery is low",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 52,
+  "label": "Low battery warning (%)",
+  "section": "When the battery is low",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Critical battery warning (%)",
+  "section": "When the battery is low",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Sleep automatically",
+  "section": "When the battery is low",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Sleep at (%)",
+  "section": "When the battery is low",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Battery full notification (%)",
+  "section": "When the battery is low",
+  "kind": "item"
+ },
+ {
+  "page": 52,
+  "label": "Set the battery full notification to 101 to turn it off.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Nothing to set",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "This computer does not expose charging settings.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Charge limit",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 53,
+  "label": "Stop charging at",
+  "section": "Charge limit",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Start charging below",
+  "section": "Charge limit",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Battery health",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 53,
+  "label": "Maximum capacity",
+  "section": "Battery health",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Cycle count",
+  "section": "Battery health",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "The limit is stored by the battery controller. Some laptops forget it after a restart or a firmware update, and then it has to be set again. This page does not make it permanent.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 53,
+  "label": "Change the charge limit?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Location",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 54,
+  "label": "Home folder",
+  "section": "Location",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Largest items",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 54,
+  "label": "Calculatingâ¦",
+  "section": "Largest items",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Nothing here!",
+  "section": "Largest items",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Free up space",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 54,
+  "label": "Empty trash",
+  "section": "Free up space",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Clean package cache",
+  "section": "Free up space",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Open in File Manager",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Empty trash?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 54,
+  "label": "Clean package cache?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Your fingers",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "Saved fingerprints",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "No fingerprints yet",
+  "section": "Saved fingerprints",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Add fingerprint",
+  "section": "Saved fingerprints",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Test",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "Test fingerprint",
+  "section": "Test",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Use fingerprint for",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "Unlocking the lock screen",
+  "section": "Use fingerprint for",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "System sign-in uses PAM",
+  "section": "Use fingerprint for",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Sensor",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "Scan type",
+  "section": "Sensor",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Enrollment",
+  "section": "Sensor",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Capacity",
+  "section": "Sensor",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Privacy",
+  "section": "Sensor",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Software",
+  "section": "Sensor",
+  "kind": "item"
+ },
+ {
+  "page": 55,
+  "label": "Remove",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 55,
+  "label": "Delete all fingerprints",
+  "section": "Remove",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Update system packages only",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Update AUR packages only",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Update Flatpak apps only",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Maintenance",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 56,
+  "label": "Remove orphan packages",
+  "section": "Maintenance",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Clean package cache",
+  "section": "Maintenance",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Remove unused Flatpak runtimes",
+  "section": "Maintenance",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Rank mirrors",
+  "section": "Maintenance",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Update history",
+  "section": "Maintenance",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Notifications",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 56,
+  "label": "Check for updates in the background",
+  "section": "Notifications",
+  "kind": "item"
+ },
+ {
+  "page": 56,
+  "label": "Check every (minutes)",
+  "section": "Notifications",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Time zone",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "No matching time zone",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Loadingâ¦",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "The change was not applied",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Date & time",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 57,
+  "label": "Set time automatically",
+  "section": "Date & time",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Time zone",
+  "section": "Time zone",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "12-hour / 24-hour format",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 57,
+  "label": "Use 24-hour format",
+  "section": "12-hour / 24-hour format",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Morning and evening marker",
+  "section": "12-hour / 24-hour format",
+  "kind": "item"
+ },
+ {
+  "page": 57,
+  "label": "Clock",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 57,
+  "label": "Second precision",
+  "section": "Clock",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "The language of the shell's own screens, and the language and formats your system uses.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "Interface Language",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 58,
+  "label": "Shell language",
+  "section": "Interface Language",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "System",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 58,
+  "label": "System language",
+  "section": "System",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "Locale",
+  "section": "System",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "Date and time format",
+  "section": "System",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "Numbers and currency",
+  "section": "System",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "Measurement system",
+  "section": "System",
+  "kind": "item"
+ },
+ {
+  "page": 58,
+  "label": "The system language and formats are set in /etc/locale.conf (localectl set-locale, which needs administrator rights). The shell language above only changes the shell's own screens.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 59,
+  "label": "Layouts",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 59,
+  "label": "Loadingâ¦",
+  "section": "Layouts",
+  "kind": "item"
+ },
+ {
+  "page": 59,
+  "label": "On-screen keyboard",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 59,
+  "label": "Pin on startup",
+  "section": "On-screen keyboard",
+  "kind": "item"
+ },
+ {
+  "page": 59,
+  "label": "Shortcuts",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 59,
+  "label": "Cheat sheet",
+  "section": "Shortcuts",
+  "kind": "item"
+ },
+ {
+  "page": 59,
+  "label": "Keyboard layouts are set in your Hyprland configuration (input:kb_layout), so the list here is read-only.",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Reset Settings style?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Reset shell settings?",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Done",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Reset Settings style",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Reset shell settings",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Restart the shell",
+  "section": "",
+  "kind": "item"
+ },
+ {
+  "page": 60,
+  "label": "Only the shell's own settings are reset. Your files, apps and system settings are not touched.",
+  "section": "",
+  "kind": "item"
+ }
+]

@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=InfinityX
+Description=Project Infinity X boot animation (from the phone ROM)
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/infinityx
+ScriptFile=/usr/share/plymouth/themes/infinityx/infinityx.script

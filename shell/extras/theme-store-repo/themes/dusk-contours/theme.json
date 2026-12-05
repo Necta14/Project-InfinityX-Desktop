@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "dusk-contours",
+  "name": "Dusk Contours",
+  "author": "Project InfinityX",
+  "version": "1.0",
+  "description": "The stock InfinityX shapes in their original dark purple, drifting slowly. Cookie clock, floating bar.",
+  "license": "GPL-3.0-or-later",
+  "tags": [
+    "dark",
+    "animated",
+    "default"
+  ],
+  "previews": [
+    "previews/wallpaper.png"
+  ],
+  "apply": {
+    "colors": {
+      "mode": "dark",
+      "scheme": "scheme-tonal-spot"
+    },
+    "settings": {
+      "bar.cornerStyle": 1,
+      "bar.floatStyleShadow": true,
+      "background.widgets.clock.style": "cookie",
+      "background.widgets.clock.styleLocked": "android",
+      "appearance.themedIcons.shape": "circle",
+      "background.animatedLayers.speed": 50,
+      "background.animatedLayers.amount": 100
+    },
+    "animated": "animated"
+  }
+}

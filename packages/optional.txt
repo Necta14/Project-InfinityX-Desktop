@@ -1,0 +1,53 @@
+# Package list: OPTIONAL. Each group enables one feature. Nothing here is installed by default;
+# the installer asks per group and only in interactive mode.
+
+# Video wallpapers
+mpvpaper
+
+# Screen recording
+wf-recorder
+
+# Screen translate (with OCR from the recommended list)
+translate-shell
+
+# Music recognition
+songrec
+
+# Audio visualiser
+cava
+libcava
+
+# Audio effects page
+easyeffects
+
+# Location for the weather widget
+geoclue
+
+# Display layout editor (writes monitors.lua)
+nwg-displays
+
+# Local AI helpers used by a few scripts
+ollama
+
+# Phone Hub (needs an Android phone with the companion app)
+scrcpy
+android-tools
+phonehub
+
+# Cloudflare WARP toggle
+cloudflare-warp-bin
+
+# Apps inventory sources
+flatpak
+waydroid
+
+# Misc single-feature tools
+7zip
+yt-dlp
+libqalculate
+psmisc
+procps-ng
+fastfetch
+
+# Boot splash (see plymouth/README.md; the installer has its own opt-in stage)
+plymouth

@@ -1,0 +1,37 @@
+# Infinity X animation: part a (once) -> b (looped) -> c (once) -> the last frame stays.
+# 30 fps; plymouth calls the refresh function about 50 times per second.
+Window.SetBackgroundTopColor(0, 0, 0);
+Window.SetBackgroundBottomColor(0, 0, 0);
+
+NA = 60;
+NB = 60;
+NC = 105;
+LOOPS = 3;
+FPS = 30;
+
+fun Pad(n) {
+  if (n < 10) return "00" + n;
+  if (n < 100) return "0" + n;
+  return "" + n;
+}
+
+sprite = Sprite();
+counter = 0;
+last = -1;
+
+fun Refresh() {
+  f = Math.Int(counter * FPS / 50);
+  counter++;
+  if (f == last) return;
+  last = f;
+  total = NA + NB * LOOPS + NC;
+  if (f >= total) f = total - 1;
+  if (f < NA) name = "a-" + Pad(f) + ".png";
+  else if (f < NA + NB * LOOPS) name = "b-" + Pad((f - NA) % NB) + ".png";
+  else name = "c-" + Pad(f - NA - NB * LOOPS) + ".png";
+  img = Image(name);
+  sprite.SetImage(img);
+  sprite.SetX(Window.GetX() + (Window.GetWidth() - img.GetWidth()) / 2);
+  sprite.SetY(Window.GetY() + (Window.GetHeight() - img.GetHeight()) / 2);
+}
+Plymouth.SetRefreshFunction(Refresh);

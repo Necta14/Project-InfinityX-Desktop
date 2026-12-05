@@ -1,0 +1,74 @@
+# Package list: REQUIRED. The desktop does not start or is badly broken without these.
+# One package per line. A "# ..." line starts a group; names listed in aur.txt come from the AUR.
+
+# Shell and compositor
+quickshell-git
+hyprland
+uwsm
+hypridle
+hyprlock
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+
+# Qt 6 modules the shell imports (QtQuick, Qt5Compat, Shapes, Positioning, Multimedia, ...)
+qt6-base
+qt6-declarative
+qt6-5compat
+qt6-svg
+qt6-wayland
+qt6-multimedia
+qt6-multimedia-ffmpeg
+qt6-shadertools
+qt6-positioning
+qt6-imageformats
+qt6-virtualkeyboard
+
+# KDE frameworks imported from QML (org.kde.kirigami, org.kde.syntaxhighlighting)
+kirigami
+kdeclarative
+syntax-highlighting
+
+# Colour generation and Python scripts
+matugen
+uv
+python
+python-pillow
+python-numpy
+
+# Command line tools used all over the shell scripts
+jq
+curl
+bash
+libnotify
+xdg-utils
+xdg-user-dirs
+glib2
+
+# Audio (PipeWire), network, Bluetooth, battery, polkit, keyring
+wireplumber
+pipewire
+pipewire-pulse
+libpulse
+networkmanager
+bluez
+bluez-utils
+upower
+polkit
+polkit-kde-agent
+gnome-keyring
+libsecret
+
+# Clipboard history, brightness, screenshots
+wl-clipboard
+cliphist
+brightnessctl
+grim
+slurp
+
+# Terminal and shell used by the shell's built-in actions (changeable in config.json)
+kitty
+fish
+
+# Fonts the shell cannot do without (icons and the monospace font)
+ttf-jetbrains-mono-nerd
+ttf-material-symbols-variable-git

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "id": "dusk-contours-layers",
+  "name": "Dusk Contours",
+  "author": "Project InfinityX",
+  "license": "GPL-3.0-or-later",
+  "type": "layers",
+  "still": "still.png",
+  "layers": [
+    "layers-a.png",
+    "layers-b.png"
+  ],
+  "colors": [
+    "#171418",
+    "#1d191e",
+    "#231e25",
+    "#322a34",
+    "#3c323f",
+    "#4b3d4f"
+  ],
+  "motion": {
+    "speed": 1.0,
+    "amount": 1.0
+  }
+}

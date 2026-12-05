@@ -1,0 +1,28 @@
+name: validate
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check every pack
+        run: |
+          set -e
+          for d in themes/*/; do
+            python3 -I tools/theme-pack.py check "$d"
+          done
+      - name: Rebuild the index and the packs
+        run: python3 tools/build-index.py
+      - name: packs/ and index.json must be up to date
+        run: |
+          # "updated" is the date of the build, so it is ignored in the comparison
+          git diff --exit-code -- packs
+          git show HEAD:index.json | python3 -c "import json,sys; d=json.load(sys.stdin); d.pop('updated',None); print(json.dumps(d,sort_keys=True))" > /tmp/old.json
+          python3 -c "import json; d=json.load(open('index.json')); d.pop('updated',None); print(json.dumps(d,sort_keys=True))" > /tmp/new.json
+          diff /tmp/old.json /tmp/new.json || { echo "index.json is out of date: run tools/build-index.py and commit"; exit 1; }
