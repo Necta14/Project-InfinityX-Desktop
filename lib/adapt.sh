@@ -219,6 +219,8 @@ COEX
         fi
     elif [ "$D_OS_ID" = cachyos ]; then
         R_ACT "supported; this is the distribution the desktop is developed on."
+    elif [ "$D_OS_ID" = arch ]; then
+        R_ACT "supported; the installer has been run on a clean Arch Linux install."
     else
         R_ACT "supported in principle, not yet tested on $D_OS_NAME: package names may differ; unavailable ones are reported and skipped."
     fi

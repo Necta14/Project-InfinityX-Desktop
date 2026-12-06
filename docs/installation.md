@@ -33,12 +33,14 @@
 
 | Distribution | Status |
 |---|---|
-| CachyOS | **Tested** in the sense that the desktop is developed and used on it. The installer itself has not yet been run on a clean CachyOS install. |
-| Arch Linux, EndeavourOS, Manjaro and other Arch-based systems with `pacman` | **Untested.** They should work; package names and versions may differ. |
+| CachyOS | **Tested.** The desktop is developed and used daily on it. |
+| Arch Linux | **Tested.** The installer was run on a clean Arch Linux install (a virtual machine) and the desktop starts and works there. |
+| EndeavourOS, Manjaro and other Arch-based systems with `pacman` | **Untested.** They should work; package names and versions may differ. |
 | Debian, Ubuntu, Fedora, openSUSE, NixOS, ... | **Not supported.** The installer refuses politely and changes nothing. `--config-only` copies only the configuration files (no packages); you would have to provide every dependency yourself (section 7 lists them). |
 
-"Tested" means: a person ran the desktop on that distribution for daily use. It does not
-mean a clean-machine installation was verified. Only CachyOS counts so far.
+"Tested" means: a person installed and ran the desktop on that distribution. Only CachyOS and
+plain Arch Linux count so far, and each on one machine: hardware, an existing desktop or an
+existing Hyprland configuration can still behave differently on yours.
 
 Requirements: **Hyprland 0.57 or newer** (the configuration is Lua, `hl.*` API, which older
 versions do not read), a user account with `sudo`, and the `quickshell-git` AUR package.
@@ -375,7 +377,7 @@ It reads `~/.local/state/infinityx-desktop/manifest` and:
 
 ## 11. Known limitations
 
-- **Untested installer.** See the box at the top. Only CachyOS counts as tested, and only for running the desktop.
+- **Young installer.** See the box at the top. Only CachyOS and plain Arch Linux count as tested, on one machine each.
 - **Screenshots can be uploaded to a third party.** The "Google Lens" action (`Super+Shift+A`) crops the
   region you select, **uploads the image to the public file host `uguu.se`** and opens the resulting link in
   Google Lens. This happens in the shell's own region selector and in the fallback script
@@ -455,7 +457,7 @@ Run `./install.sh --check` to see the detection without changing anything. Every
 
 | Finding | How it is read | What the installer does |
 |---|---|---|
-| Distribution, family | `/etc/os-release` (`ID`, `ID_LIKE`); `pacman` present | Arch family with pacman: continues (CachyOS tested, others untested). Anything else: refuses, changes nothing, exit status 1 (`--check`: 3). Manjaro, EndeavourOS, Garuda, Artix, ... count as Arch family. |
+| Distribution, family | `/etc/os-release` (`ID`, `ID_LIKE`); `pacman` present | Arch family with pacman: continues (CachyOS and Arch Linux tested, others untested). Anything else: refuses, changes nothing, exit status 1 (`--check`: 3). Manjaro, EndeavourOS, Garuda, Artix, ... count as Arch family. |
 | Init system | `/run/systemd/system`, OpenRC/runit/s6/dinit folders | Not systemd (Artix, ...): `uwsm` is skipped, the ydotool user-service step is skipped, the session is started with `start-hyprland`/`Hyprland`, nothing is enabled for you; services (NetworkManager, bluetooth, upower, power-profiles-daemon) must be enabled with your init system. |
 | Desktops installed / running | `XDG_CURRENT_DESKTOP`, `XDG_SESSION_DESKTOP`, `DESKTOP_SESSION`, `XDG_SESSION_TYPE`, session files in `/usr/share/wayland-sessions` and `xsessions`, package names (KDE Plasma, GNOME, Hyprland, Sway, niri, COSMIC, Xfce, Cinnamon, others) | Informational: nothing of them is touched. Plasma and GNOME get the rules below. No desktop and a text console: the report prints the command to start the session. |
 | Display manager | symlink of `/etc/systemd/system/display-manager.service` (SDDM, GDM, LightDM, greetd, ly, none); enabled service on other init systems | Never changed. The summary says exactly how to pick the session there (section 8). No display manager: it prints the command. |

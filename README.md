@@ -11,8 +11,9 @@ hub, a theme store, a file manager and phone integration that are made to go tog
 
 ## Status
 
-Early. The desktop runs daily on its author's laptop (CachyOS), but it has only just been opened up:
-the installer is new and has been run on CachyOS and on a clean Arch Linux install. Expect rough edges and report them.
+Early. The desktop runs daily on its author's laptop (CachyOS), and the installer has also been
+tested on a clean, plain Arch Linux install. It has only just been opened up, so expect rough edges
+on other setups and report them.
 
 ## What is in it
 

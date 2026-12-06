@@ -8,8 +8,8 @@ What to send back is in section "What to copy back" at the end.
 
 ## 0. Before you start
 
-- A machine with an Arch-based distribution (CachyOS is the tested one; Arch, EndeavourOS, Manjaro,
-  Garuda, Artix are welcome). A virtual machine is fine for the first run; a real GPU is better for the session itself.
+- A machine with an Arch-based distribution (CachyOS and plain Arch Linux are the tested ones; EndeavourOS,
+  Manjaro, Garuda, Artix are welcome). A virtual machine is fine for the first run; a real GPU is better for the session itself.
 - Know which desktop you use now and how you log in (a login screen, or a text console).
 - A second way in, in case the new session does not start: another TTY (Ctrl+Alt+F3) or your old session.
 
@@ -118,5 +118,5 @@ After the uninstall check: `ls -la ~/.config/hypr` (yours again), `ls /usr/share
 - Whether `uwsm start -e -D Hyprland hyprland.desktop`, started from the launcher by your display manager, gives the
   session its environment (cursor theme, Qt platform theme).
 - How each display manager (SDDM, GDM, LightDM, greetd, ly) shows the new session entry.
-- Package names on distributions other than CachyOS, and the AUR package names (they were not looked up online).
+- Package names on distributions other than CachyOS and Arch Linux, and the AUR package names (they were not looked up online).
 - NVIDIA and hybrid-GPU machines: the installer only prints notes.
