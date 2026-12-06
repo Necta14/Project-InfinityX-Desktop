@@ -69,6 +69,9 @@ slurp
 kitty
 fish
 
+# Application icons: without an icon theme the launcher, the dock and the File Manager show placeholders
+breeze-icons
+
 # Fonts the shell cannot do without (icons and the monospace font)
 ttf-jetbrains-mono-nerd
 ttf-material-symbols-variable-git

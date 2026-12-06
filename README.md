@@ -12,7 +12,7 @@ hub, a theme store, a file manager and phone integration that are made to go tog
 ## Status
 
 Early. The desktop runs daily on its author's laptop (CachyOS), but it has only just been opened up:
-the installer is new and has not been tested on many machines. Expect rough edges and report them.
+the installer is new and has been run on CachyOS and on a clean Arch Linux install. Expect rough edges and report them.
 
 ## What is in it
 
@@ -37,6 +37,9 @@ cd Project-InfinityX-Desktop
 ./install.sh --dry-run   # shows every step, changes nothing
 ./install.sh
 ```
+
+The installer also builds the **File Manager** and **Phone Hub** from their repositories (as pacman
+packages, a few minutes each); answer no, or pass `--no-filemanager` / `--no-phonehub`, to skip them.
 
 Requirements in short: an Arch-based distribution, Hyprland 0.57 or newer, Quickshell
 (`quickshell-git` from the AUR). Everything else is listed, with what each package is for, in the

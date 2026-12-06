@@ -1,6 +1,6 @@
 # Installing Project InfinityX Desktop
 
-> **Status: the installer is new and has not been tested on a clean machine yet.**
+> **Status: the installer is new. It has been run on CachyOS and on a clean Arch Linux install; other setups are untested.**
 > It was exercised with `--dry-run`, with `--check` against faked systems (Plasma, GNOME,
 > existing Hyprland configs, TTY-only, Manjaro, Artix without systemd, a non-Arch distribution)
 > and with real runs into a throw-away test home (`--prefix-home`), including backups, the
@@ -110,18 +110,20 @@ backup folder, the manifest, and how to start the session.
 | # | Stage | Asks | What it changes |
 |---|---|---|---|
 | 0 | Preflight and detection | nothing | Refuses to run as root. Checks the checkout is complete and that `shell/` is not empty. Reads an existing manifest. Detects the system and prints the report (section 13). With an existing Hyprland config asks a/b/c (section 13). |
-| 1 | Distribution check | nothing | Refuses a non-Arch system or one without `pacman` (nothing changed; `--config-only` overrides). Warns if the system is not CachyOS (untested). |
+| 1 | Distribution check | nothing | Refuses a non-Arch system or one without `pacman` (nothing changed; `--config-only` overrides). Warns if the system is neither CachyOS nor Arch Linux (untested). |
 | 2 | Packages | one question per group (see below) | Runs `sudo pacman -S --needed ...` for repository packages and your AUR helper (`yay`/`paru`) for AUR packages. The exact command is printed first. Names unavailable in the repositories and not listed as AUR are reported and skipped. If no helper exists, the AUR packages are listed and skipped (**quickshell-git is an AUR package; without it the shell cannot start**). |
 | 3 | Python venv | "Create the venv ...?" | `uv venv --python 3.12 ~/.local/state/quickshell/.venv` and `uv pip install -r packages/python-requirements.txt`. If the whole list fails (usually `pygobject` without its build packages) it retries one package at a time and reports failures. |
-| 4 | Fonts | "Download Google Sans Flex now?" | Downloads one `.ttf` over HTTPS from the Google Fonts repository into `~/.local/share/fonts/google-sans-flex/` and runs `fc-cache`. The font is licensed under the SIL Open Font License 1.1 (OFL). The file header is checked to be a font. No checksum is pinned (see limitations). Override the URL with the environment variable `GOOGLE_SANS_FLEX_URL`. |
+| 4 | Fonts | "Download Google Sans Flex now?" | Downloads one `.ttf` over HTTPS from the Google Fonts repository (a second address is tried if the first one fails) into `~/.local/share/fonts/google-sans-flex/` and runs `fc-cache`. The font is licensed under the SIL Open Font License 1.1 (OFL). The file header is checked to be a font. No checksum is pinned (see limitations). Override the URL with the environment variable `GOOGLE_SANS_FLEX_URL`. |
 | 5 | Configuration files | one question per component | Copies the Hyprland config, matugen, kitty, fuzzel, uwsm env. Backs up everything that exists. |
-| 6 | The shell | "Install the shell?" | Copies `shell/` to `~/.config/quickshell/infinityx` (existing folder moved to the backup). |
+| 6 | The shell | "Install the shell?" | Copies `shell/` to `~/.config/quickshell/infinityx` (existing folder moved to the backup). Adds the menu entries **InfinityX Settings** and **Software Update** to `~/.local/share/applications/` and their icon to `~/.local/share/icons/`. |
 | 6b | Session entry (profile mode only) | "Run this command now?" (sudo) | Installs the launcher `~/.local/bin/infinityx-session`, writes the session file to the state folder and offers the one `sudo install` command that puts it in `/usr/share/wayland-sessions`. |
 | 7 | Keyboard layouts | layouts, pre-filled with the ones detected on your system | Adds a marked block to `custom/general.lua` (of the installed config) with `kb_layout` and `Super+Space` to switch. |
 | 8a | Laptop extras | "Install the laptop extras?" (default **yes on a laptop**, skipped on a desktop PC) | Copies `laptop.lua`, `lid.sh`, adds a block to `custom/keybinds.lua`. See `extras/laptop/README.md`. |
 | 8b | fastfetch | default **no** | Copies `fastfetch/` to `~/.config/fastfetch`. |
 | 8c | ydotool | default **no** | `systemctl --user enable --now ydotool.service` (needed by the on-screen keyboard; it may also need access to `/dev/uinput`, see troubleshooting). |
 | 8d | Plymouth | default **no** | **Changes the initramfs and needs a kernel command line change; needs administrator rights.** Skips with a message if `plymouth/frames/` is absent (the animation frames belong to the Project Infinity X ROM and are only included if their owners allow it). Details in `plymouth/README.md`. |
+| 9a | File Manager | "Build and install the File Manager?" (default **yes**; `--no-filemanager` skips) | Downloads the package recipe of [Project-InfinityX-Desktop-FileManager](https://github.com/Necta14/Project-InfinityX-Desktop-FileManager) into `~/.cache/infinityx-desktop/build/`, compiles it with `makepkg` (a few minutes) and installs the pacman package `infinityx-filemanager` (asks for `sudo` through pacman). Offers to install the `base-devel` group if the build tools are missing. Then asks whether folders should open with it (`xdg-mime default`, your `mimeapps.list` is backed up). Your current file manager stays installed. |
+| 9b | Phone Hub | "Build and install Phone Hub?" (default **yes**, **no** when KDE Connect is installed; `--no-phonehub` skips) | Same procedure for [Project-InfinityX-Desktop-PhoneHub](https://github.com/Necta14/Project-InfinityX-Desktop-PhoneHub): compiles the KDE Connect fork (10 minutes or more) and installs the package `phonehub`, which replaces the `kdeconnect` package (pacman asks first). The phone needs the Phone Hub app, described in that repository. |
 | - | Summary | nothing | Prints results; the manifest is at `~/.local/state/infinityx-desktop/manifest`. |
 
 Package groups in stage 2: first the **required** list (one question for the pacman command

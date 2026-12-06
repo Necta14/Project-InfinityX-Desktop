@@ -28,7 +28,21 @@
 | System security > Firewall | On (ufw), On (firewalld) or No firewall is running. |
 | System security > Security updates | Number of pending updates. Click to open [Software updates](system.md#software-updates). |
 
+| Privacy > Showcase mode | For screenshots and screen recordings. See below. |
+
 The status comes from `scripts/settings/security-status.sh` (no administrator rights).
+
+### Showcase mode
+
+A switch that replaces personal names with generic ones while you take screenshots or record the screen (`showcase.enable` in `config.json`).
+
+| Where | What changes |
+|---|---|
+| Quick settings, the Wi-Fi list of the sidebar, Settings > Network & internet | The connected network is shown as "Home Wi-Fi"; other networks and saved networks get names such as "Living room" or "Office". The hotspot name is shown as "InfinityX Hotspot" and cannot be edited while the mode is on. |
+| The drives button of the bar, Settings > Storage | Volumes are named by their size ("256 GB volume") instead of their labels. |
+| File Manager | It restarts (open windows close) and browses a demo home folder with sample files; drives are named "Local Disk" and "Removable Disk" instead of their labels. Pinned folders, remembered tabs and the Dropzone are kept apart from your real ones. |
+
+Only what is displayed changes: connecting, forgetting and every other action still use the real names. Not covered: VPN and Bluetooth names, the device name, notifications, and other applications. The path of a mounted drive still contains its label once you open it.
 
 ## Fingerprint
 

@@ -726,6 +726,10 @@ Singleton {
                 property int arbitraryRaceConditionDelay: 20 // milliseconds
             }
 
+            property JsonObject showcase: JsonObject {
+                property bool enable: false // Generic Wi-Fi names in the shell, a demo home and generic drive names in the File Manager
+            }
+
             property JsonObject workSafety: JsonObject {
                 property JsonObject enable: JsonObject {
                     property bool wallpaper: false

@@ -22,7 +22,7 @@ ContentPage {
 
     readonly property string internetSummary: {
         if (NetSettings.airplane) return Translation.tr("Airplane mode is on");
-        if (NetSettings.activeNetwork) return NetSettings.activeNetwork.ssid;
+        if (NetSettings.activeNetwork) return Showcase.wifi(NetSettings.activeNetwork.ssid);
         if (NetSettings.ethernet.connected) return Translation.tr("Ethernet");
         return NetSettings.wifiEnabled ? Translation.tr("Not connected") : Translation.tr("Wi-Fi is off");
     }

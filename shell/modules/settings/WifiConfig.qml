@@ -71,7 +71,7 @@ ContentPage {
                 id: netRow
                 required property var modelData
                 icon: NetSettings.signalIcon(modelData.strength)
-                title: modelData.ssid
+                title: Showcase.wifi(modelData.ssid)
                 subtitle: NetSettings.connectingSsid === modelData.ssid ? Translation.tr("Connecting…")
                     : modelData.active ? Translation.tr("Connected")
                     : NetSettings.isSaved(modelData.ssid) ? Translation.tr("Saved")
@@ -118,7 +118,7 @@ ContentPage {
             delegate: SegmentedRow {
                 required property var modelData
                 icon: "wifi"
-                title: modelData.name
+                title: Showcase.wifi(modelData.name)
                 subtitle: NetSettings.activeNetwork?.ssid === modelData.name ? Translation.tr("Connected")
                     : NetSettings.networks.some(n => n.ssid === modelData.name) ? Translation.tr("In range") : ""
                 onClicked: page.openPageWith("WifiDetailsConfig", { ssid: modelData.name })
@@ -129,7 +129,7 @@ ContentPage {
     // Password for a secured network
     SettingsDialog {
         id: passwordDialog
-        title: Translation.tr("Connect to “%1”").arg(page.passwordTarget)
+        title: Translation.tr("Connect to “%1”").arg(Showcase.wifi(page.passwordTarget))
         acceptText: Translation.tr("Connect")
         onAccepted: if (passwordField.text.length >= 8) NetSettings.connect(page.passwordTarget, passwordField.text, false)
         MaterialTextField {

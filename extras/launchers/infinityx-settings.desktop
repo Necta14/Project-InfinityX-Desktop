@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=InfinityX Settings
+Name[ro]=Setări InfinityX
+Name[de]=InfinityX-Einstellungen
+Name[es]=Ajustes de InfinityX
+Name[ru]=Настройки InfinityX
+GenericName=System settings
+GenericName[ro]=Setări de sistem
+GenericName[de]=Systemeinstellungen
+GenericName[es]=Ajustes del sistema
+GenericName[ru]=Параметры системы
+Comment=Wi-Fi, Bluetooth, display, sound, apps, updates and shell personalization
+Icon=infinityx
+Exec=qs -p "@SHELL_DIR@/settings.qml"
+Terminal=false
+Categories=Settings;DesktopSettings;
+Keywords=settings;wifi;bluetooth;sound;display;apps;updates;wallpaper;theme;infinityx;

@@ -43,8 +43,10 @@ ContentPage {
             title: Translation.tr("Hotspot name")
             ConfigTextField {
                 placeholderText: Translation.tr("Network name")
-                text: page.h.ssid
-                onTextChanged: if (text.length > 0 && text !== page.h.ssid) NetSettings.setHotspotField("802-11-wireless.ssid", text)
+                // Showcase mode shows a made-up name, which must never be written back
+                enabled: !Showcase.enabled
+                text: Showcase.enabled ? Showcase.hotspotName : page.h.ssid
+                onTextChanged: if (!Showcase.enabled && text.length > 0 && text !== page.h.ssid) NetSettings.setHotspotField("802-11-wireless.ssid", text)
             }
         }
         SegmentedRow {

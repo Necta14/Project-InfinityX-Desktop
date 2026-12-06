@@ -529,6 +529,18 @@
  },
  {
   "page": 10,
+  "label": "Privacy",
+  "section": "",
+  "kind": "section"
+ },
+ {
+  "page": 10,
+  "label": "Showcase mode",
+  "section": "Privacy",
+  "kind": "item"
+ },
+ {
+  "page": 10,
   "label": "This is a read-only overview. Disk encryption, Secure Boot and the firewall are set up outside the shell.",
   "section": "",
   "kind": "item"

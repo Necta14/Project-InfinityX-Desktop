@@ -124,6 +124,20 @@ ContentPage {
         }
     }
 
+    ContentSection {
+        title: Translation.tr("Privacy")
+
+        ConfigSwitch {
+            buttonIcon: "visibility_off"
+            text: Translation.tr("Showcase mode")
+            checked: Config.options.showcase.enable
+            onCheckedChanged: if (checked !== Config.options.showcase.enable) Config.options.showcase.enable = checked
+            StyledToolTip {
+                text: Translation.tr("For screenshots and screen recordings: Wi-Fi networks get generic names, and the File Manager restarts with a demo home folder and generic drive names")
+            }
+        }
+    }
+
     SettingsFooter {
         text: Translation.tr("This is a read-only overview. Disk encryption, Secure Boot and the firewall are set up outside the shell.")
     }

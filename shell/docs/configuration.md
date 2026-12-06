@@ -757,6 +757,14 @@ Timing workarounds.
 |---|---|---|---|---|
 | `hacks.arbitraryRaceConditionDelay` | int | `20` | Milliseconds of delay used by the overview and the clipboard history to avoid timing problems. | config.json only |
 
+### Showcase mode (`showcase`)
+
+Generic names instead of personal ones, for screenshots and screen recordings.
+
+| Key | Type | Default | Description | Settings |
+|---|---|---|---|---|
+| `showcase.enable` | bool | `false` | Wi-Fi networks, saved networks and the hotspot are shown under made-up names (actions keep using the real ones), and volumes by their size instead of their labels. The File Manager follows the same switch: it restarts with a demo home folder and generic drive names. | Security & privacy > Privacy > Showcase mode |
+
 ### Work safety (`workSafety`)
 
 Hides some content on public networks.

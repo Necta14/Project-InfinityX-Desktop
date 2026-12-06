@@ -11,6 +11,9 @@ noto-fonts-cjk
 noto-fonts-emoji
 ttf-twemoji
 
+# Qt applications follow the shell's colours (the session sets QT_QPA_PLATFORMTHEME=kde)
+plasma-integration
+
 # Settings pages and default-app buttons (KDE modules, system monitor, volume mixer)
 kcmutils
 kdialog

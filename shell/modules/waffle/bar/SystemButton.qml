@@ -90,7 +90,7 @@ BarButton {
 
     BarToolTip {
         extraVisibleCondition: root.shouldShowTooltip && internetHoverArea.containsMouse
-        text: Translation.tr("%1\nInternet access").arg(Network.ethernet ? Translation.tr("Network") : Network.networkName)
+        text: Translation.tr("%1\nInternet access").arg(Network.ethernet ? Translation.tr("Network") : Showcase.networkName)
     }
     BarToolTip {
         extraVisibleCondition: root.shouldShowTooltip && volumeHoverArea.containsMouse

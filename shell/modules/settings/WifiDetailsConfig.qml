@@ -10,7 +10,7 @@ ContentPage {
     id: page
     forceWidth: true
     readonly property string ssid: pageArgs.ssid ?? ""
-    pageTitle: ssid
+    pageTitle: Showcase.wifi(ssid)
 
     signal goBack()
 
@@ -26,7 +26,7 @@ ContentPage {
 
     SettingsHeader {
         icon: page.ap ? NetSettings.signalIcon(page.ap.strength) : "wifi"
-        title: page.ssid
+        title: Showcase.wifi(page.ssid)
         summary: NetSettings.connectingSsid === page.ssid ? Translation.tr("Connecting…")
             : page.connected ? Translation.tr("Connected") : page.ap ? Translation.tr("Not connected") : Translation.tr("Out of range")
     }
@@ -101,7 +101,7 @@ ContentPage {
 
     SettingsDialog {
         id: forgetDialog
-        title: Translation.tr("Forget “%1”?").arg(page.ssid)
+        title: Translation.tr("Forget “%1”?").arg(Showcase.wifi(page.ssid))
         acceptText: Translation.tr("Forget")
         onAccepted: {
             NetSettings.forget(page.ssid);

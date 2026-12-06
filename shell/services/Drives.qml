@@ -188,7 +188,8 @@ Singleton {
     function makeVolume(dev, part, encrypted, locked, readOnlyMounts, dirtyNames) {
         const mounts = root.mountsOf(dev);
         const mountpoint = mounts[0] ?? "";
-        const label = dev.label || part.label || (root.genericPartLabel(part.partlabel) ? "" : (part.partlabel ?? ""));
+        // Showcase mode: volume labels are personal, so every volume falls back to its size ("256 GB volume")
+        const label = Showcase.enabled ? "" : (dev.label || part.label || (root.genericPartLabel(part.partlabel) ? "" : (part.partlabel ?? "")));
         const fstype = locked ? "crypto_LUKS" : (dev.fstype ?? "");
         const readOnly = mountpoint !== "" && readOnlyMounts.includes(dev.path);
         return {

@@ -3,7 +3,7 @@
 # fuzzel, uwsm) and the shell. Interactive, idempotent, never deletes or overwrites without
 # a timestamped backup. It first detects what you run now (distribution, desktop, display manager,
 # an existing Hyprland setup, GPU, audio, network, ...) and adapts; ./install.sh --check prints that
-# report and changes nothing. See docs/installation.md. NOTE: not yet tested on a clean machine.
+# report and changes nothing. See docs/installation.md. Tested on CachyOS and on a clean Arch Linux install; other setups are untested.
 set -euo pipefail
 
 REPO_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
@@ -17,12 +17,20 @@ WITH_LAPTOP=0
 WITH_FASTFETCH=0
 WITH_YDOTOOL=0
 WITH_PLYMOUTH=0
+NO_FILEMANAGER=0
+NO_PHONEHUB=0
 CHECK=0
 CONFIG_ONLY=0
 NO_LOG=0
 HYPR_MODE_OPT=""
 ORIG_ARGS="$*"
-GOOGLE_SANS_FLEX_URL="${GOOGLE_SANS_FLEX_URL:-https://github.com/google/fonts/raw/main/ofl/googlesansflex/GoogleSansFlex%5BGRAD%2CROND%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf}"
+# Google Sans Flex (OFL). The file name in the Google Fonts repository has changed before, so the
+# addresses are tried in order; GOOGLE_SANS_FLEX_URL, when set, is tried first.
+GOOGLE_SANS_FLEX_URLS=(
+    "https://github.com/google/fonts/raw/main/ofl/googlesansflex/GoogleSansFlex%5BROND%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf"
+    "https://github.com/end-4/google-sans-flex/raw/main/GoogleSansFlex-VariableFont_GRAD%2CROND%2Copsz%2Cslnt%2Cwdth%2Cwght.ttf"
+)
+if [ -n "${GOOGLE_SANS_FLEX_URL:-}" ]; then GOOGLE_SANS_FLEX_URLS=("$GOOGLE_SANS_FLEX_URL" "${GOOGLE_SANS_FLEX_URLS[@]}"); fi
 MIN_HYPRLAND="0.57"
 
 usage() {
@@ -40,6 +48,8 @@ Usage: ./install.sh [options]
   --with-fastfetch     offer the fastfetch config (default answer: yes)
   --with-ydotool       offer enabling the ydotool user service (default answer: yes)
   --with-plymouth      offer the Plymouth boot theme (default answer: yes; needs sudo)
+  --no-filemanager     do not build and install the project's File Manager
+  --no-phonehub        do not build and install Phone Hub (the KDE Connect fork)
   --check              detect this system and print what the installer would do about each
                        finding; changes nothing (exit status 3 on an unsupported system)
   --hypr-mode MODE     what to do with an existing Hyprland config without asking: profile
@@ -50,7 +60,8 @@ Usage: ./install.sh [options]
   --help, -h           this help
 
 Optional stages are OFF by default. With --yes they only run if you also pass the
-matching --with-* option.
+matching --with-* option. The File Manager and Phone Hub are part of the desktop: they are
+built unless you answer no or pass the matching --no-* option.
 USAGE
 }
 
@@ -69,6 +80,8 @@ while [ $# -gt 0 ]; do
         --with-fastfetch) WITH_FASTFETCH=1 ;;
         --with-ydotool) WITH_YDOTOOL=1 ;;
         --with-plymouth) WITH_PLYMOUTH=1 ;;
+        --no-filemanager) NO_FILEMANAGER=1 ;;
+        --no-phonehub) NO_PHONEHUB=1 ;;
         --check) CHECK=1 ;;
         --config-only) CONFIG_ONLY=1; NO_PACKAGES=1 ;;
         --no-log) NO_LOG=1 ;;
@@ -195,9 +208,10 @@ stage_distro() {
     info "Detected: $D_OS_NAME ($D_OS_ID), family $D_FAMILY, init $D_INIT"
     if [ "$SUPPORTED" -eq 1 ]; then
         ok "pacman found: Arch-based system."
-        if [ "$D_OS_ID" != cachyos ]; then
-            warn "only CachyOS has been tested so far; $D_OS_ID is untested."
-        fi
+        case "$D_OS_ID" in
+            cachyos|arch) ;;
+            *) warn "only CachyOS and Arch Linux have been tested so far; $D_OS_ID is untested." ;;
+        esac
         return 0
     fi
     if [ "$CONFIG_ONLY" -eq 1 ]; then
@@ -402,7 +416,7 @@ stage_fonts() {
     if [ -e "$file" ]; then info "Already present: $file"; return 0; fi
     info "The shell's main font, Google Sans Flex, has no distribution package. It is licensed under the"
     info "SIL Open Font License 1.1 (OFL) and can be downloaded freely from the Google Fonts repository."
-    info "URL: $GOOGLE_SANS_FLEX_URL"
+    info "URL: ${GOOGLE_SANS_FLEX_URLS[0]}"
     info "Destination: $file"
     if ! command -v curl >/dev/null 2>&1; then add_warning "curl missing, font not downloaded"; return 0; fi
     if ! ask "Download Google Sans Flex now?" y; then add_skipped "Google Sans Flex font"; return 0; fi
@@ -410,18 +424,24 @@ stage_fonts() {
         dry "curl -fL --proto '=https' -o <temp> <url>; copy to $file; fc-cache"
         return 0
     fi
-    local tmp magic
+    local tmp magic url got=0
     tmp=$(mktemp); TMP_FILES+=("$tmp")
-    if ! curl -fL --proto '=https' --tlsv1.2 -o "$tmp" -- "$GOOGLE_SANS_FLEX_URL"; then
+    for url in "${GOOGLE_SANS_FLEX_URLS[@]}"; do
+        if ! curl -fL --proto '=https' --tlsv1.2 -o "$tmp" -- "$url"; then
+            note "not available: $url"
+            continue
+        fi
+        magic=$(head -c 4 "$tmp" | od -An -tx1 | tr -d ' \n')
+        case "$magic" in
+            00010000|74727565|4f54544f) got=1; break ;;
+            *) note "not a font file: $url" ;;
+        esac
+    done
+    if [ "$got" -eq 0 ]; then
         add_warning "font download failed. Get Google Sans Flex from https://fonts.google.com/specimen/Google+Sans+Flex and put the .ttf in $dir"
         add_skipped "Google Sans Flex font"
         return 0
     fi
-    magic=$(head -c 4 "$tmp" | od -An -tx1 | tr -d ' \n')
-    case "$magic" in
-        00010000|74727565|4f54544f) ;;
-        *) add_warning "the downloaded file is not a font (wrong header); not installed"; add_skipped "Google Sans Flex font"; return 0 ;;
-    esac
     chmod 644 -- "$tmp"
     place_file "$tmp" "$file"
     if command -v fc-cache >/dev/null 2>&1; then fc-cache -f "$dir" >/dev/null 2>&1 || true; fi
@@ -513,6 +533,120 @@ stage_shell() {
     if ! ask "Install the shell?" y; then add_skipped "shell"; return 0; fi
     place_dir "$REPO_DIR/shell" "$dst"
     add_installed "shell -> $dst"
+    install_launchers "$dst"
+}
+
+# Menu entries for the Settings app and the update page, so launchers and "open with" lists find them
+install_launchers() {
+    local shell_dir=$1 entry
+    place_file "$REPO_DIR/extras/icons/infinityx.svg" "$DATA_HOME/icons/hicolor/scalable/apps/infinityx.svg"
+    for entry in infinityx-settings infinityx-software-update; do
+        place_content "$DATA_HOME/applications/$entry.desktop" \
+            "$(sed "s|@SHELL_DIR@|$shell_dir|g" "$REPO_DIR/extras/launchers/$entry.desktop")"
+    done
+    add_installed "menu entries: InfinityX Settings, Software Update"
+}
+
+# ---------------------------------------------------------------- stage 9: the project's applications
+# They run last: everything else is already in place if a long build is interrupted.
+# Both are separate repositories with an Arch package recipe (packaging/arch). They are built from
+# source with makepkg and installed as normal pacman packages, so pacman can update or remove them.
+APPS_RAW="${IXD_APPS_RAW:-https://raw.githubusercontent.com}"
+
+apps_possible() {
+    if [ "$NO_PACKAGES" -eq 1 ] || [ "$D_PACMAN" != 1 ]; then
+        info "Skipped (--no-packages or no pacman)."; return 1
+    fi
+    if [ "$HOME_DIR" != "$REAL_HOME" ]; then
+        info "Test install into another home: system packages are not built."; return 1
+    fi
+    return 0
+}
+
+# build_app <label> <package> <owner/repository> <recipe file>...
+build_app() {
+    local label=$1 pkg=$2 repo=$3; shift 3
+    local dir="${XDG_CACHE_HOME:-$REAL_HOME/.cache}/infinityx-desktop/build/$pkg" f args=(-si --needed)
+    [ "$ASSUME_YES" -eq 1 ] && args+=(--noconfirm)
+    case "$dir" in *\ *) add_warning "$label: the cache folder path contains a space, which its build cannot handle ($dir)"; return 1 ;; esac
+    info "Recipe: $APPS_RAW/$repo/main/packaging/arch/  ->  $dir"
+    show_cmd makepkg "${args[@]}"
+    if [ "$DRY_RUN" -eq 1 ]; then return 0; fi
+    local need=() tool
+    for tool in git curl makepkg fakeroot gcc; do command -v "$tool" >/dev/null 2>&1 || need+=("$tool"); done
+    if [ "${#need[@]}" -gt 0 ]; then
+        info "Build tools missing (${need[*]}): they come with the base-devel group, git and curl."
+        show_cmd sudo pacman -S --needed base-devel git curl
+        if ! ask "Install them now?" y || ! sudo pacman -S --needed base-devel git curl; then
+            add_warning "$label was not built: the build tools are missing"
+            return 1
+        fi
+    fi
+    mkdir -p -- "$dir"
+    for f in "$@"; do
+        if ! curl -fsSL --proto '=https' --tlsv1.2 -o "$dir/$f" -- "$APPS_RAW/$repo/main/packaging/arch/$f"; then
+            add_warning "$label: could not download $f from $APPS_RAW/$repo"
+            return 1
+        fi
+    done
+    if (cd "$dir" && makepkg "${args[@]}"); then
+        manifest_add system "package $pkg was installed; remove it with: sudo pacman -R $pkg"
+        add_installed "$label (package $pkg, built with makepkg)"
+        return 0
+    fi
+    add_warning "$label: the build or the installation failed. Retry by hand: cd $dir && makepkg -si"
+    return 1
+}
+
+stage_filemanager() {
+    step "9a. File Manager (built from source)"
+    if [ "$NO_FILEMANAGER" -eq 1 ]; then add_skipped "File Manager (--no-filemanager)"; return 0; fi
+    if ! apps_possible; then add_skipped "File Manager"; return 0; fi
+    info "The project's own file manager: tabs, split view, a Dropzone and the Open/Save dialogs."
+    info "It is compiled on this machine (a few minutes, about 2 GB of free memory) and installed as"
+    info "the pacman package 'infinityx-filemanager'. Your current file manager stays installed."
+    if pacman -Qq infinityx-filemanager >/dev/null 2>&1; then
+        if ! ask "It is already installed. Rebuild it to get the latest version?" n; then
+            add_skipped "File Manager (already installed)"; return 0
+        fi
+    elif ! ask "Build and install the File Manager?" y; then
+        add_skipped "File Manager"; return 0
+    fi
+    build_app "File Manager" infinityx-filemanager Necta14/Project-InfinityX-Desktop-FileManager PKGBUILD || return 0
+    if [ "$DRY_RUN" -eq 1 ] || ! command -v xdg-mime >/dev/null 2>&1; then return 0; fi
+    if ask "Open folders with the File Manager by default?" y; then
+        backup_item "$CONFIG_HOME/mimeapps.list"
+        if xdg-mime default org.infinityx.filemanager.desktop inode/directory; then
+            manifest_add decision default-file-manager "org.infinityx.filemanager.desktop (set with xdg-mime; your previous mimeapps.list is in the backup)"
+            add_installed "default file manager: File Manager"
+        else
+            add_warning "xdg-mime could not set the default file manager"
+        fi
+    fi
+}
+
+stage_phonehub() {
+    step "9b. Phone Hub (built from source)"
+    if [ "$NO_PHONEHUB" -eq 1 ]; then add_skipped "Phone Hub (--no-phonehub)"; return 0; fi
+    if ! apps_possible; then add_skipped "Phone Hub"; return 0; fi
+    info "Phone Hub is a fork of KDE Connect: notifications, files, phone apps in windows, the phone as a"
+    info "second screen. It is compiled on this machine (10 minutes or more) and installed as the pacman"
+    info "package 'phonehub'. The phone needs the Phone Hub app; see the README of the repository:"
+    info "https://github.com/Necta14/Project-InfinityX-Desktop-PhoneHub"
+    local def=y
+    if pacman -Qq phonehub >/dev/null 2>&1; then
+        if ! ask "It is already installed. Rebuild it to get the latest version?" n; then
+            add_skipped "Phone Hub (already installed)"; return 0
+        fi
+    else
+        if pacman -Qq kdeconnect >/dev/null 2>&1; then
+            info "KDE Connect is installed. The 'phonehub' package replaces it (pacman asks before removing it);"
+            info "your pairings are kept. Answer no to keep KDE Connect as it is."
+            def=n
+        fi
+        if ! ask "Build and install Phone Hub?" "$def"; then add_skipped "Phone Hub"; return 0; fi
+    fi
+    build_app "Phone Hub" phonehub Necta14/Project-InfinityX-Desktop-PhoneHub PKGBUILD phonehub.install || return 0
 }
 
 # ---------------------------------------------------------------- stage 7: keyboard layouts
@@ -848,7 +982,7 @@ main() {
     info "Project InfinityX Desktop installer"
     info "Target home: $HOME_DIR    Repository: $REPO_DIR"
     if [ "$DRY_RUN" -eq 1 ]; then info "DRY RUN: nothing will be changed."; fi
-    info "This installer has not been tested on a clean machine yet."
+    info "Tested on CachyOS and on a clean Arch Linux install; other setups are untested."
     print_report
     if [ "$SUPPORTED" -eq 0 ] && [ "$CONFIG_ONLY" -eq 0 ]; then
         err "$UNSUPPORTED_REASON"
@@ -874,6 +1008,8 @@ main() {
     stage_fastfetch
     stage_ydotool
     stage_plymouth
+    stage_filemanager
+    stage_phonehub
     check_hyprland_version
     summary
 }

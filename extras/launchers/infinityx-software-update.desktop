@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Software Update
+Name[ro]=Actualizări software
+Name[de]=Softwareaktualisierung
+Name[es]=Actualización de software
+Name[ru]=Обновление программ
+Comment=pacman, AUR and Flatpak updates
+Icon=system-software-update
+Exec=env II_SETTINGS_PAGE=UpdatesConfig qs -p "@SHELL_DIR@/settings.qml"
+Terminal=false
+Categories=Settings;PackageManager;
+Keywords=update;upgrade;pacman;yay;paru;aur;flatpak;
